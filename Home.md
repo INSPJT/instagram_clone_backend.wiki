@@ -1,1 +1,2 @@
 - [Commit Message Rule](./Commit-Message-Rule)
+- [AWS Setting](./AWS Setting)
