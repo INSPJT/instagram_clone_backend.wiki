@@ -11,7 +11,7 @@ localhost(ec2 환경 내) -> 3306(mysql)
 각 팀별로 username 설정
 back, front, ios, aos
 
-비밀번호는 슬랙에 공지해두었습니다.
+pem key 및 비밀번호는 슬랙 [공지] 참조.
 
 # ec2 접속
 ```
