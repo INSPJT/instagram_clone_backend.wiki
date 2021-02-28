@@ -9,3 +9,16 @@ localhost(ec2 환경 내) -> 3306(mysql)
 
 3) iam
 
+
+
+# ec2 접속
+```
+ssh ubuntu@13.209.101.178
+```
+password : vonge11a!
+
+# mysql 접속
+```
+mysql -u yuri -p
+```
+password : 1234
