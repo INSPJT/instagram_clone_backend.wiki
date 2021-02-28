@@ -10,15 +10,13 @@ localhost(ec2 환경 내) -> 3306(mysql)
 3) iam
 
 
-
+비밀번호는 슬랙에 공지해두었습니다.
 # ec2 접속
 ```
 ssh ubuntu@13.209.101.178
 ```
-password : vonge11a!
 
 # mysql 접속
 ```
 mysql -u yuri -p
 ```
-password : 1234
