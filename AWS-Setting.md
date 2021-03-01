@@ -22,3 +22,8 @@ ssh ubuntu@13.209.101.178
 ```
 mysql -u yuri -p
 ```
+
+# java 설치
+```
+sudo apt-get install openjdk-11-jdk
+```
