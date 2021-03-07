@@ -1,3 +1,8 @@
-- [Commit Message Rule](./Commit-Message-Rule)
-- [AWS Setting](./AWS-Setting)
-- [Maven and Gradle](https://github.com/INSPJT/instagram_clone_backend/wiki/Maven-and-Gradle)
+# Client 참고
+* [Swagger UI](http://13.209.101.178/swagger-ui.html)
+
+
+# Server Wiki
+* [Commit Message Rule](https://github.com/INSPJT/instagram_clone_backend/wiki/Commit-Message-Rule)
+* [AWS Setting](https://github.com/INSPJT/instagram_clone_backend/wiki/AWS-Setting)
+* [Maven and Gradle](https://github.com/INSPJT/instagram_clone_backend/wiki/Maven-and-Gradle)
