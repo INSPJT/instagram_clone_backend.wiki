@@ -1,6 +1,6 @@
 # Client 참고
 * [Swagger UI](http://13.209.101.178/swagger-ui.html)
-
+* [H2](http://13.209.101.178/h2-console)
 
 # Server Wiki
 * [Commit Message Rule](https://github.com/INSPJT/instagram_clone_backend/wiki/Commit-Message-Rule)
