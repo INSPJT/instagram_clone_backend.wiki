@@ -1,6 +1,6 @@
 # Client 참고
-* [Swagger UI](http://13.209.101.178/swagger-ui.html)
-* [H2](http://13.209.101.178/h2-console)
+* [Swagger UI](https://yurivon.ml/swagger-ui.html)
+* [H2](https://yurivon.ml/h2-console/) 
 
 # Server Wiki
 * [Commit Message Rule](https://github.com/INSPJT/instagram_clone_backend/wiki/Commit-Message-Rule)
@@ -8,3 +8,4 @@
 * [Maven and Gradle](https://github.com/INSPJT/instagram_clone_backend/wiki/Maven-and-Gradle)
 * [Spring Security JWT](https://github.com/INSPJT/instagram_clone_backend/wiki/Spring-Security---JWT)
 * [Spring Exception Handling](https://github.com/INSPJT/instagram_clone_backend/wiki/Spring-Exception-Handling)
+ 
