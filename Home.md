@@ -15,3 +15,6 @@
 * [Backend CI/CD](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-CI-CD)
 * [Backend GitFlow and Tag CI](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-Git-Flow-and-Tag-CI)
 * [Valut](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
+
+# Wiki에 이미지 올릴때 사용하는 이슈
+https://github.com/INSPJT/instagram_clone_backend/issues/130
