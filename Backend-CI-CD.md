@@ -13,11 +13,11 @@
 - Git Actions 만드는 방법
 
 <div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="100%"></img>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="50%"></img>
 </div>
 
 <div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="100%"></img>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="50%"></img>
 </div>
 
 ## Backend Project에 3가지 Github Actions 존재
