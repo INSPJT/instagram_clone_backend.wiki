@@ -27,6 +27,14 @@
 
 ## Actions 재배포하는 법, EC2 재시작시
 
+0. 만약 배포버전과 이미 돌고 있으면 id 확인하고 stop 하고 삭제
+```
+Actions 에러가 날경우에 다음과 같이 함.
+$ docker ps -a
+$ docker stop [docker id]
+$ docker rm [docker id]
+```
+
 1. runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
 ```
  nohup run.sh & 
@@ -192,3 +200,5 @@ jobs:
 ```
 
 ## 참고
+- [도커 관련 명령어 블로그 1](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=foxrain93&logNo=220663874441)
+- [도커 관련 명령어 블로그 2](https://velog.io/@wlsdud2194/-Docker-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B3%B8-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
