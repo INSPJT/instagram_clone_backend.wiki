@@ -2,7 +2,7 @@
 
 ## Issues and Goals
 
-- Backend가 갑자기 이슈가 생겨서 서버가 다운되면 누구든지 다시 배포하기 위해서 정리를 함.
+- 갑자기 이슈가 생겨서 서버가 다운되면 누구든지 다시 배포하기 위해서 정리를 함.
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
 
