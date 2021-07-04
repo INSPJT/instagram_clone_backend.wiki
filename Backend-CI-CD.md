@@ -11,7 +11,7 @@
 
 1. CI with Gradle(Spring Boot, Gradle build 동작 테스트 및 Codecov bot 테스트)
 
-2. CI/CD (build and deploy, 도커 형태로 EC2 배포)
+2. CI/CD (build and deploy, 도커 형태로 AWS EC2 배포)
 
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
 
