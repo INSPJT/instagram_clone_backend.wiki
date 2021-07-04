@@ -6,7 +6,7 @@
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
 
-## Git Actions 관련 설명, CI/CD 설명
+## CI/CD 설명, Git Actions 관련 설명
 
 - 작성 예정
 
