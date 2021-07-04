@@ -28,6 +28,7 @@
 ## Actions 재배포하는 법, EC2 재시작시
 
 
+- [Vault 설정 참고](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
 
 ## Actions xml 작성파일 및 설명
 
