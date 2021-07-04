@@ -12,12 +12,15 @@
 
 - Git Actions 만드는 방법
 
-<div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="50%"></img>
-</div>
+new workflows를 누른다.
 
 <div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="50%"></img>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="30%"></img>
+</div>
+
+빨간색 박스의 글 부분을 누르면 actions의 xml를 작성하는 곳이 생성된다.
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="30%"></img>
 </div>
 
 ## Backend Project에 3가지 Github Actions 존재
