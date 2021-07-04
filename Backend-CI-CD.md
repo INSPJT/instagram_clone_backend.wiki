@@ -36,11 +36,11 @@
 
 3. Vault 연결 및 설정
 
+- [Vault 설정 참고](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
+
 4. docker ps -a로 docker backend, vault 상태 확인
 
-5. 상태가 off 일때 docker restart id로 시작
-
-- [Vault 설정 참고](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
+5. 상태가 off 일때 재시작, docker restart id로 시작
 
 ## Actions xml 작성파일 및 설명
 
