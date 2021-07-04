@@ -23,7 +23,10 @@
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="40%"></img>
 </div>
 
-3. Actions xml 작성을 한다.
+3. Actions xml 작성을 한다. 
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes4.PNG" width="50%"></img>
+</div>
 
 4. 아래 경로에 저장이된다.
 - [Actions xml 경로](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
