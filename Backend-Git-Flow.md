@@ -38,18 +38,23 @@ https://github.com/heonilp/study/blob/master/instagramside/pic/gitflow_inst_01.p
 github action 배포할때 tag 참고
 
 1. github action 태그 ci 날짜로 남기는 법 예제
+
 https://stackoverflow.com/questions/60963759/use-github-actions-to-create-a-tag-but-not-a-release
+
 https://github.com/tvdias/github-tagger
 
 2. github action 태그 ci 버전으로 남기는 법 예제
+
 https://github.com/marketplace/actions/github-tag
 
 3. 제대로 남겨지나 github action ci 실습 - tag 성공시 버전으로 남겨짐 
+
 https://colorscripter.com/s/E0cHmIt
 
 4. 하지만, build실패시 tag가 따로 돌아서 실패해도 tag가 남겨지기 때문에 build에 넣어야함 
 
 5. 어차피 생각해보니까 따라 ci하는거라서 master 코드가 머지될시(코드가 변경)되니까 그냥 따로 tag ci를 두면되니까 3번로직으로하면 가능하겠네요.. 
+
 https://colorscripter.com/s/3xWVm1D
 
 5. PR해서 머지된 브랜치 삭제 참고자료(CI 이용)
