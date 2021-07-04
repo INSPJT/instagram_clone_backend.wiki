@@ -4,6 +4,8 @@
 
 - [배포 시 Master 태그 관리 #95](https://github.com/INSPJT/instagram_clone_backend/issues/95)
 
+## CI(자동화)
+- [mastertag](https://github.com/INSPJT/instagram_clone_backend/blob/master/.github/workflows/mastertag.yml)
 
 ## 개발 단계
 
