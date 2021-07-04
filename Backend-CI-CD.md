@@ -14,3 +14,7 @@
 2. CI/CD (build and deploy,도커 배포)
 
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
+
+## 관련 xml 작성파일 및 설명
+
+- [workflows xml파일](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
