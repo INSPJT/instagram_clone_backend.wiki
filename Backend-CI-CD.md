@@ -266,6 +266,13 @@ jobs:
         body: ${{ steps.tag_version.outputs.changelog }}
 ```
 
+- 다음과 같이 Master에 머지되면 다음과 같은 과정을 체크하고 Tag를 남긴다.
+
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/tagbuild.PNG width="50%"></img>
+</div>
+
+
 ## 참고
 - [도커 관련 명령어 블로그 1](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=foxrain93&logNo=220663874441)
 - [도커 관련 명령어 블로그 2](https://velog.io/@wlsdud2194/-Docker-%EB%8F%84%EC%BB%A4-%EA%B8%B0%EB%B3%B8-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
