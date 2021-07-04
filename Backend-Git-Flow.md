@@ -5,6 +5,7 @@
 - [배포 시 Master 태그 관리 #95](https://github.com/INSPJT/instagram_clone_backend/issues/95)
 
 ## CI(자동화)
+- Tag 자동화는 Git Actions 이용해서 가능합니다.
 - [mastertag](https://github.com/INSPJT/instagram_clone_backend/blob/master/.github/workflows/mastertag.yml)
 
 ## 릴리즈 태그 버전 올리는 문서, 테스트 및 관련 Backend 패치노트
