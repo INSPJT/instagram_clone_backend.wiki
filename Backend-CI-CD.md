@@ -10,7 +10,7 @@
 
 ## CI/CD 설명, Git Actions, build and deploy (배포 흐름)
 
-- [Github Actions EC2 CI/CD 전체 단계 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
+- [Github Actions EC2 CI/CD 설명, 설정 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
 
 - CI/CD 설명
 
