@@ -31,7 +31,7 @@
 그림 깨질시 링크
 https://github.com/heonilp/study/blob/master/instagramside/pic/gitflow_inst_01.png
 
-## 대략적 git flow 순서
+## Git Flow 순서
 1. 개발 :  develop branch를 base로 작업별로 feature branch를 생성하고, 해당 branch에서 관련 작업을 진행 
 2. 작업 완료 후 이를 develop branch에 PR merge, 그다음 또다시 develop branch를 base로 하여 release branch를 생성하고 이 branch에서 배포에 필요한 문서 작업 혹은 버그 수정.
 3. 핫픽스 있을 때 master와 develop branch는 싱크를 맞춰야되니 수동으로 함
