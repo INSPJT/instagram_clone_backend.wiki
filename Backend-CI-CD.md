@@ -27,9 +27,9 @@
 
 ## Actions 재배포하는 법, EC2 재시작시 대응
 
-0. 만약 배포버전과 이미 돌고 있으면 id 확인하고 stop 하고 삭제
+0. 만약 배포버전과 이미 돌고 있으면 Backend id 확인하고 stop 하고 삭제
 ```
-Actions 에러가 날경우에 다음과 같이 함.
+Actions Backend 에러가 날경우에 다음과 같이 함. Valut는 삭제하지말것
 $ docker ps -a
 $ docker stop [docker id]
 $ docker rm [docker id]
