@@ -15,7 +15,7 @@
 
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
 
-## 배포 흐름
+## CI/CD build and deploy (배포 흐름)
 
 ## Actions Workflows
 
