@@ -9,6 +9,9 @@
 - [mastertag xml 작성](https://github.com/INSPJT/instagram_clone_backend/blob/master/.github/workflows/mastertag.yml)
 - [관련 ACtions 보기](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
 
+## 커밋 메시지 관련 Backend Message Role
+- [Backend Message Role](https://github.com/INSPJT/instagram_clone_backend/wiki/Commit-Message-Rule)
+
 ## 릴리즈 태그 버전 올리는 문서, 테스트 및 관련 Backend 패치노트
 - [how-does-it-work 문서 자료](https://semantic-release.gitbook.io/semantic-release/#how-does-it-work)
 - [커밋 메세지로 feat: 추가하니까 마이너 버전 올라간거 확인](https://github.com/INSPJT/instagram_clone_backend/releases/tag/v0.1.0)
