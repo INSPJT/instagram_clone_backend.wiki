@@ -1,4 +1,4 @@
-# Backend Git Flow 정책
+# Backend Git Flow
 
 
 ## 개발 단계
