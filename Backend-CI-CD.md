@@ -9,6 +9,7 @@
 ## CI/CD 설명, Git Actions, build and deploy (배포 흐름)
 
 - [Github Actions EC2 CI/CD 전체 단계 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
+- EC2와 Actions이랑 설정하는 걸 참고하려면 돌파고님 블로그 참조해주세요!
 
 - Github Actions 만드는 방법
 
