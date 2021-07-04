@@ -160,3 +160,5 @@ vault kv get aws/insta
 ![image](https://user-images.githubusercontent.com/36031420/124376745-71ced780-dce3-11eb-80e3-9b0d6bc67d22.png)
 
 위 자리에 기록하면 됩니다.
+
+![vault boy](https://w7.pngwing.com/pngs/830/640/png-transparent-vault-boy-logo-fallout-new-vegas-fallout-3-fallout-4-vault-tec-workshop-the-vault-video-game-vault-boy-thumbnail.png)
