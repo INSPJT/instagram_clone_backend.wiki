@@ -96,3 +96,6 @@ vault login
 ![image](https://user-images.githubusercontent.com/36031420/124375305-86f43800-dcdc-11eb-9fd1-944b364c0194.png)
 
 아까 언씰키와 함께 발급해준 root token을 이용해 login 하자. 이제 루트 토큰이 할 수 있는 권한만큼 Vault의 기능이나 특정 패스 접근이 가능해졌다.
+
+## 6) vault에 k/v넣기
+남은 목표 : 우리가 사용할 key, vaule를 입력하고, 앱에서 접근할수 있도록 토큰 발급해줘서 앱에 해당 값 넣기
