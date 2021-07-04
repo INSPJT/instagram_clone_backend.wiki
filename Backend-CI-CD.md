@@ -27,6 +27,18 @@
 
 ## Actions 재배포하는 법, EC2 재시작시
 
+1. runner 폴더 들어가서 run.sh 동작
+```
+ nohup run.sh & 
+```
+
+2. 최근 Actions CI/CD Re-run-jobs 실행
+
+3. Vault 연결 및 설정
+
+4. docker ps -a로 docker 상태확인
+
+5. 상태가 off 일때 docker restart id로 시작
 
 - [Vault 설정 참고](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
 
