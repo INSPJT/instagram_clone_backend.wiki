@@ -6,6 +6,7 @@
 
 ## Git Actions 관련 설명, CI/CD 설명
 
+- 작성 예정
 
 ## Backend Project에 3가지 Github Actions 존재
 
@@ -16,6 +17,8 @@
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
 
 ## CI/CD build and deploy (배포 흐름)
+
+- 작성 예정
 
 ## Actions Workflows
 
@@ -55,6 +58,8 @@ $ docker restart [docker id]
 ```
 
 ## Actions xml 작성파일 및 설명
+
+- 주석 설명 예정
 
 - [workflows xml파일](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
 
