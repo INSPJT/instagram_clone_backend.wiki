@@ -34,7 +34,52 @@
 
 - [workflows xml파일](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
 
-1. CI/CD
+1. CI with Gradle.xml 설명
+``` xml
+name: CI with Gradle
+
+on:
+  push:
+    branches: [ master, develop, release/** ]
+  pull_request:
+    branches: [ master, develop, release/** ]
+
+jobs:
+  build:
+    name: Gradle Checks
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v2
+    - name: Set up JDK 11
+      uses: actions/setup-java@v1
+      with:
+        java-version: 11
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+    - name: Cache Gradle packages
+      uses: actions/cache@v2
+      with:
+        path: |
+          ~/.gradle/caches
+          ~/.gradle/wrapper
+        key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+        restore-keys: |
+          ${{ runner.os }}-gradle
+    - name: Build with Gradle
+      run: ./gradlew build -x test
+
+    - name: Test
+      run: ./gradlew test testCoverage
+
+    - name: Codecov
+      uses: codecov/codecov-action@v1.2.1
+      with:
+        token: ${{ secrets.CODECOV_TOKEN }}
+        file: ./build/reports/jacoco/test/jacocoTestReport.xml
+```
+
+2. CI/CD 설명
 ``` xml
 name: CI/CD
 
