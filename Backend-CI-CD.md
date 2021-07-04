@@ -25,7 +25,7 @@
 
 3. Actions xml 작성을 한다. 
 <div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes4.PNG" width="50%"></img>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes4.PNG" width="100%"></img>
 </div>
 
 4. 아래 경로에 저장이된다.
