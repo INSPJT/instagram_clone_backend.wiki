@@ -2,7 +2,7 @@
 
 ## Issues and Goal
 
-- [Issues and Goal](https://github.com/INSPJT/instagram_clone_backend/issues/95)
+- [배포 시 Master 태그 관리 #95](https://github.com/INSPJT/instagram_clone_backend/issues/95)
 
 
 ## 개발 단계
