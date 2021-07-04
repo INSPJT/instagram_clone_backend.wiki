@@ -5,7 +5,7 @@
 - [배포 시 Master 태그 관리 #95](https://github.com/INSPJT/instagram_clone_backend/issues/95)
 
 ## CI(자동화)
-- Tag 자동화는 Git Actions 이용해서 가능합니다. Actions -> New workflow 클릭하고 yml 작성
+- Tag 자동화는 Git Actions 이용해서 가능합니다. Actions -> New workflow 클릭하고 yml 파일 작성
 - [mastertag xml 작성](https://github.com/INSPJT/instagram_clone_backend/blob/master/.github/workflows/mastertag.yml)
 - [관련 ACtions 보기](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
 
