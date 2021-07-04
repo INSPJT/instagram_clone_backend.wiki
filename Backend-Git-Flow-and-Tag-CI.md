@@ -1,6 +1,6 @@
 # Backend Git Flow and Tag CI
 
-## Issues and Goal
+## Issues and Goals
 
 - [배포 시 Master 태그 관리 #95](https://github.com/INSPJT/instagram_clone_backend/issues/95)
 
