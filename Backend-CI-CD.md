@@ -6,7 +6,7 @@
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
 
-## EC2와 Actions이랑 설정 과정 
+## AWS EC2와 Github Actions이랑 설정 과정 
 
 - EC2와 Actions이랑 설정하는 걸 참고하려면 돌파고님 블로그 참조해주세요!
 
