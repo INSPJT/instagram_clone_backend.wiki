@@ -12,5 +12,5 @@
 * [Maven and Gradle](https://github.com/INSPJT/instagram_clone_backend/wiki/Maven-and-Gradle)
 * [Spring Security JWT](https://github.com/INSPJT/instagram_clone_backend/wiki/Spring-Security---JWT)
 * [Spring Exception Handling](https://github.com/INSPJT/instagram_clone_backend/wiki/Spring-Exception-Handling)
-* [Backend GitFlow](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-Git-Flow)
+* [Backend GitFlow and Tag CI](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-Git-Flow-and-Tag-CI)
  
