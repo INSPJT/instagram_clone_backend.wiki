@@ -9,7 +9,7 @@
 
 ## Backend Project에 3가지 Actions 존재
 
-1. CI with Gradle(동작 테스트 및 테스팅)
+1. CI with Gradle(Spring Boot, Gradle 동작 테스트 및 테스팅)
 
 2. CI/CD (build and deploy,도커 배포)
 
