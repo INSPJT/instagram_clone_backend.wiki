@@ -47,7 +47,7 @@ CI/CD의 "CD"는 지속적인 서비스 제공(Continuous Delivery) 및/또는 �
 
 5. 다음 번 수정시에 pull, 머지하여서 해당 파일을 수정한다.  
 
-## Backend Project 3가지 Github Actions 존재
+## Backend Project 3가지 Github Actions 역할 설명
 
 1. CI with Gradle(Spring Boot, Gradle build 동작 테스트 및 Codecov bot 테스트)
 
