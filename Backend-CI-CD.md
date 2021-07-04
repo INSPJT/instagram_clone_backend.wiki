@@ -15,6 +15,18 @@
 
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
 
-## xml 작성파일 및 설명
+## Actions xml 작성파일 및 설명
 
 - [workflows xml파일](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
+
+## 배포 흐름
+
+## 관련 Actions 작업들
+
+1. CI with Gradle(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/gradle.yml)
+
+2. CI/CD(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/cicd.yml)
+
+3. release-tag(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
+
+## Actions 재배포하는 법
