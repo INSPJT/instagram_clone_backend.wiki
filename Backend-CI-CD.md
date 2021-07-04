@@ -150,6 +150,11 @@ jobs:
         file: ./build/reports/jacoco/test/jacocoTestReport.xml
 ```
 
+- 다음과 같이 build를 하면서 다음과 같은 과정을 체크한다.
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/gradlecheck.PNG" width="100%"></img>
+</div>
+
 2. CI/CD 설명
 ``` xml
 name: CI/CD
