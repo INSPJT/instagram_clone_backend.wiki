@@ -8,7 +8,7 @@
 
 ## CI/CD 설명, Git Actions 관련 설명
 
-- [Git Actions CI/CD 전체 단계 세팅(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
+- [Git Actions EC2 CI/CD 전체 단계 세팅 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
 
 - Git Actions 만드는 방법
 
