@@ -7,7 +7,7 @@
 ## Git Actions 관련
 
 
-## Backend Project에 3가지 Actions 존재
+## Backend Project에 3가지 Github Actions 존재
 
 1. CI with Gradle(Spring Boot, Gradle build 동작 테스트 및 Codecov bot 테스트)
 
