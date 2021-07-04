@@ -149,6 +149,7 @@ s.6qAJChqy6Z7Xry6gBI1MPMQw
 이 토큰이 이제 mp라는 정책이 적용된 토큰입니다. 얘로 우리 아까 그 키밸류 꺼내지나 확인해 볼까요?
 ```
 vault login s.6qAJChqy6Z7Xry6gBI1MPMQw
+vault kv get aws/insta
 ```
 ![image](https://user-images.githubusercontent.com/36031420/124376713-477d1a00-dce3-11eb-90ad-89b13b5ecf03.png)
 
@@ -158,3 +159,4 @@ vault login s.6qAJChqy6Z7Xry6gBI1MPMQw
 
 ![image](https://user-images.githubusercontent.com/36031420/124376745-71ced780-dce3-11eb-80e3-9b0d6bc67d22.png)
 
+위 자리에 기록하면 됩니다.
