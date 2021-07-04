@@ -3,3 +3,14 @@
 ## Issues and Goals
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
+
+## Git Actions 관련
+
+
+## Backend Project에 3가지 Actions 존재
+
+1. CI with Gradle(동작 테스트 및 테스팅)
+
+2. CI/CD (build and deploy,도커 배포)
+
+3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
