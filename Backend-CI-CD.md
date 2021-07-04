@@ -21,7 +21,7 @@
 
 ## 배포 흐름
 
-## 관련 Actions 작업들
+## Actions Workflows
 
 1. [CI with Gradle](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/gradle.yml)
 
