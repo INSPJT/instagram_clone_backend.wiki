@@ -23,10 +23,10 @@
 
 ## 관련 Actions 작업들
 
-1. CI with Gradle(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/gradle.yml)
+1. [CI with Gradle](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/gradle.yml)
 
-2. CI/CD(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/cicd.yml)
+2. [CI/CD 배포](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/cicd.yml)
 
-3. release-tag(https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
+3. [release-tag](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
 
 ## Actions 재배포하는 법
