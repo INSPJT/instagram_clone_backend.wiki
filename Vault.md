@@ -35,6 +35,7 @@ docker run -itd --name vault-server -p 8199:8199 --cap-add=IPC_LOCK -e 'VAULT_LO
 ```
 ## 2) 환경변수 설정, vault status
 EC2에 vault cli가 깔려있다. vault 라고 쳐보면 동작하는 것이 그것. 이 cli가 server를 찾아보는 기본 주소가 'https://127.0.0.1:8200' 으로 되어있다.
+
 ![image](https://user-images.githubusercontent.com/36031420/124374663-40044380-dcd8-11eb-9354-29e77d1495c6.png)
 
 (환경변수 설정을 해주지 않을 경우 cli는 적절한 클러스터를 찾지 못함)
@@ -99,3 +100,61 @@ vault login
 
 ## 6) vault에 k/v넣기
 남은 목표 : 우리가 사용할 key, vaule를 입력하고, 앱에서 접근할수 있도록 토큰 발급해줘서 앱에 해당 값 넣기
+
+```
+vault secrets enable -path=aws/ kv
+```
+이 명령어는 vault밑의 aws/ 라는 패스에 kv라는 시크릿 엔진을 만들겠다는 의미입니다 대충뭐
+우리가 넣을 kv값 위치가 aws/insta니까요.
+
+![image](https://user-images.githubusercontent.com/36031420/124375660-56150280-dcde-11eb-88bf-b2ff041c2813.png)
+
+이제 요따가 우리가 볼트에서 관리하고 싶은 데이터를 넣어줍시다.
+
+```
+vault kv put aws/insta accessKey={accessKey} secretKey={secretKey}
+```
+![image](https://user-images.githubusercontent.com/36031420/124375918-68437080-dcdf-11eb-8a21-2a8278817d10.png)
+
+잘 들어갔네요.
+
+이상태로도 boot app에 root token을 주면 사용 가능합니다. 루트는 거진 대부분 다된다보심 되니까요
+아래는 이제 위 aws/insta에만 접근 가능한 토큰을 줘서 부트앱에서는 이 토큰으로 접근하게 하는 부분입니다.
+
+## 6) 특정 정책을 가진 토큰을 발급하기
+my_policy.hcl
+```
+path "aws/insta" {
+    capabilities = ["read"]
+}
+```
+이런 파일을 작성하시구
+```
+vault policy write mp my_policy.hcl
+```
+mp라는 이름의 정책을 my_policy.hcl을 참고해서 만든다 라는 의미입니다. (아마 이 작업할때 루트 토큰으로 로그인되어 있어야 할거에요.)
+
+![image](https://user-images.githubusercontent.com/36031420/124376071-223adc80-dce0-11eb-8009-1493e0152548.png)
+
+이제 위 policy가 적용된 토큰을 만들어 봅시다.
+
+```
+vault write auth/token/create policies="mp"
+```
+![image](https://user-images.githubusercontent.com/36031420/124376208-cc1a6900-dce0-11eb-897b-286ba439a71b.png)
+
+```
+s.6qAJChqy6Z7Xry6gBI1MPMQw
+```
+이 토큰이 이제 mp라는 정책이 적용된 토큰입니다. 얘로 우리 아까 그 키밸류 꺼내지나 확인해 볼까요?
+```
+vault login s.6qAJChqy6Z7Xry6gBI1MPMQw
+```
+![image](https://user-images.githubusercontent.com/36031420/124376713-477d1a00-dce3-11eb-90ad-89b13b5ecf03.png)
+
+네 잘되네요. 이 토큰을 부트앱에 쥐어줘서 쓰게 하도록 합시다.
+
+[이 파일에 쓰면 됨](https://github.com/INSPJT/instagram_clone_backend/blob/master/src/main/resources/application-real.yml)
+
+![image](https://user-images.githubusercontent.com/36031420/124376745-71ced780-dce3-11eb-80e3-9b0d6bc67d22.png)
+
