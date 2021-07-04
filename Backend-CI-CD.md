@@ -24,6 +24,7 @@
 </div>
 
 3. Actions xml 작성을 한다. 
+- xml 이름 설정과, 작성, Maketplace, Documentation를 볼수 있다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes4.PNG" width="100%"></img>
 </div>
