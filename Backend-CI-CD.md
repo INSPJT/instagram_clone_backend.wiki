@@ -6,14 +6,8 @@
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
 
-## AWS EC2와 Github Actions이랑 설정 과정 
 
-- EC2와 Actions이랑 설정하는 걸 참고하려면 돌파고님 블로그 참조해주세요!
-
-- [Github Actions EC2 CI/CD 설명, 설정 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
-
-## CI/CD 설명, Git Actions, build and deploy (배포 흐름)
-
+## CI/CD 설명
 
 - CI/CD 설명
 
@@ -25,6 +19,11 @@ CI/CD의 "CD"는 지속적인 서비스 제공(Continuous Delivery) 및/또는 �
 
 지속적인 배포(또 다른 의미의 "CD": Continuous Deployment)란 개발자의 변경 사항을 리포지토리에서 고객이 사용 가능한 프로덕션 환경까지 자동으로 릴리스하는 것을 의미합니다. 이는 애플리케이션 제공 속도를 저해하는 수동 프로세스로 인한 운영팀의 프로세스 과부하 문제를 해결합니다. 지속적인 배포는 파이프라인의 다음 단계를 자동화함으로써 지속적인 제공이 가진 장점을 활용합니다.
 
+
+## AWS EC2와 Github Actions이랑 설정 과정  Git Actions, build and deploy (배포 흐름)
+
+- EC2와 Actions이랑 설정하는 걸 참고하려면 돌파고님 블로그 참조해주세요!
+- [Github Actions EC2 CI/CD 설명, 설정 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
 
 - Github Actions 만드는 방법
 
