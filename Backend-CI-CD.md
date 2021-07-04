@@ -155,7 +155,7 @@ jobs:
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/gradlecheck.PNG" width="50%"></img>
 </div>
 
-2. CI/CD 설명
+2. CI/CD 설명- 두가지 과정이 있습니다. 
 
 - Dockerfile로 build부분에서 Docker build를 하고 deploy를 합니다. 관련되서 돌파고님 블로그 참조해주세요.
 
