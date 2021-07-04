@@ -25,7 +25,8 @@
 
 3. Actions xml 작성을 한다.
 
-4. 아래 그림과 같이 경로에 저장이된다.
+4. 아래 경로에 저장이된다.
+- [Actions xml 경로](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
 
 ## Backend Project에 3가지 Github Actions 존재
 
