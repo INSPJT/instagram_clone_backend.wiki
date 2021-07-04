@@ -34,7 +34,8 @@
 
 1. runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
 ```
- nohup run.sh & 
+$ cd actions-runner
+$ nohup run.sh & 
 ```
 
 2. 최근 Actions CI/CD Re-run-jobs 실행
