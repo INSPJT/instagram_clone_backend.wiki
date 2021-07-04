@@ -10,6 +10,16 @@
 
 - 작성 예정
 
+- Git Actions 만드는 방법
+
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="100%"></img>
+</div>
+
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="100%"></img>
+</div>
+
 ## Backend Project에 3가지 Github Actions 존재
 
 1. CI with Gradle(Spring Boot, Gradle build 동작 테스트 및 Codecov bot 테스트)
