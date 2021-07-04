@@ -216,6 +216,15 @@ jobs:
           docker ps -q --filter "name=insta" | grep -q . && docker stop insta && docker rm -fv insta
           docker run -itd -v /var/log:/var/log -p 8080:8080 --name insta -e profile=real --network host ${{ env.DOCKER_IMAGE }}:${{ env.VERSION }}
 ```
+- 다음과 같이 Dockerbuild를 하면서 다음과 같은 과정을 체크한다.
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/DockerBuild.PNG" width="50%"></img>
+</div>
+
+- 다음과 같이  Deploy(EC2에 도커 배포)하기 위해 다음과 같은 과정을 체크한다.
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/Deploy.PNG" width="50%"></img>
+</div>
 
 3. mastertag.yml 설명
 
