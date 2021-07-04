@@ -267,11 +267,9 @@ jobs:
 ```
 
 - 다음과 같이 Master에 머지되면 다음과 같은 과정을 체크하고 Tag를 남긴다.
-
 <div>
-<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/tagbuild.PNG width="50%"></img>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/tagbuild.PNG" width="50%"></img>
 </div>
-
 
 ## 참고
 - [도커 관련 명령어 블로그 1](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=foxrain93&logNo=220663874441)
