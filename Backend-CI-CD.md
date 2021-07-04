@@ -228,7 +228,7 @@ jobs:
 
 3. mastertag.yml 설명
 
-- [tag CI 관련 설명 WIKI](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-Git-Flow-and-Tag-CI)
+- [Tag CI 관련 설명 WIKI](https://github.com/INSPJT/instagram_clone_backend/wiki/Backend-Git-Flow-and-Tag-CI)
 
 ``` xml
 
