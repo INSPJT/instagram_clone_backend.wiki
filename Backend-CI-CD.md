@@ -232,7 +232,7 @@ jobs:
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/DockerBuild.PNG" width="50%"></img>
 </div>
 
-- 다음과 같이  Deploy(EC2에 도커 배포)하기 위해 다음과 같은 과정을 체크한다.
+- 다음과 같이  Deploy(EC2에 도커 배포)하기 위해 다음과 같은 과정을 체크한다. 중요한 것은 runner가 ec2에 실행되야 동작을 합니다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/Deploy.PNG" width="50%"></img>
 </div>
