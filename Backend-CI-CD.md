@@ -27,7 +27,7 @@
 
 ## Actions 재배포하는 법, EC2 재시작시
 
-1. runner 폴더 들어가서 run.sh 동작
+1. runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
 ```
  nohup run.sh & 
 ```
@@ -36,7 +36,7 @@
 
 3. Vault 연결 및 설정
 
-4. docker ps -a로 docker 상태확인
+4. docker ps -a로 docker backend, vault 상태 확인
 
 5. 상태가 off 일때 docker restart id로 시작
 
