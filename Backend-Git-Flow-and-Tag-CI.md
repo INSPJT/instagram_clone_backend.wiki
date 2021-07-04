@@ -9,7 +9,7 @@
 - [mastertag xml 작성](https://github.com/INSPJT/instagram_clone_backend/blob/master/.github/workflows/mastertag.yml)
 - [관련 ACtions 보기](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
 
-## 커밋 메시지 관련 Backend Message Role
+## Backend team - 커밋 메시지 관련 Backend Message Role
 - [Backend Message Role](https://github.com/INSPJT/instagram_clone_backend/wiki/Commit-Message-Rule)
 
 ## 릴리즈 태그 버전 올리는 문서, 테스트 및 관련 Backend 패치노트
