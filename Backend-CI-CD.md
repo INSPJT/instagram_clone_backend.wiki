@@ -32,14 +32,6 @@
 
 ## Actions 재배포하는 법, EC2 재시작시 대응
 
-0. 만약 배포버전과 이미 돌고 있으면 Backend id 확인하고 stop 하고 삭제
-```
-Actions Backend 에러가 날경우에 다음과 같이 함. vault는 삭제하지말것
-$ docker ps -a
-$ docker stop [docker id]
-$ docker rm [docker id]
-```
-
 1. runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
 ```
  nohup run.sh & 
@@ -47,15 +39,23 @@ $ docker rm [docker id]
 
 2. 최근 Actions CI/CD Re-run-jobs 실행
 
-3. Vault 연결 및 설정
+3. 만약 배포버전과 이미 돌고 있으면 Backend id 확인하고 stop 하고 삭제
+```
+Actions Backend 에러가 날경우에 다음과 같이 함. vault는 삭제하지말것
+$ docker ps -a
+$ docker stop [docker id]
+$ docker rm [docker id]
+```
+
+4. Vault 연결 및 설정
 
 - [Vault 설정 참고](https://github.com/INSPJT/instagram_clone_backend/wiki/Vault)
 
-4. docker backend, vault 상태 확인
+5. docker backend, vault 상태 확인
 ```
 $ docker ps -a
 ```
-5. 상태가 off 일때 재시작, docker restart [docker id]로 시작
+6. 상태가 off 일때 재시작, docker restart [docker id]로 시작
 ```
 $ docker ps -a
 $ docker restart [docker id] 
