@@ -6,7 +6,7 @@
 
 - [CI/CD 관련 글 정리 #128](https://github.com/INSPJT/instagram_clone_backend/issues/128)
 
-## CI/CD 설명, Git Actions 관련 설명
+## CI/CD 설명, Git Actions, build and deploy (배포 흐름)
 
 - [Github Actions EC2 CI/CD 전체 단계 세팅 정리(돌파고 블로그)](https://blog.naver.com/adamdoha/222292023136)
 
@@ -41,10 +41,6 @@
 2. CI/CD (build and deploy, 도커 형태로 AWS EC2 배포)
 
 3. Tag CI (Matser에 머지되면 릴리즈 Tag 생성)
-
-## CI/CD build and deploy (배포 흐름)
-
-- 작성 예정
 
 ## Actions Workflows
 
