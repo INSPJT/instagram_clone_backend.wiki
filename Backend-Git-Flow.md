@@ -1,5 +1,9 @@
 # Backend Git Flow
 
+## Issues and Goal
+
+- [Issues and Goal](https://github.com/INSPJT/instagram_clone_backend/issues/95)
+
 
 ## 개발 단계
 
