@@ -121,7 +121,7 @@ vault kv put aws/insta accessKey={accessKey} secretKey={secretKey}
 이상태로도 boot app에 root token을 주면 사용 가능합니다. 루트는 거진 대부분 다된다보심 되니까요
 아래는 이제 위 aws/insta에만 접근 가능한 토큰을 줘서 부트앱에서는 이 토큰으로 접근하게 하는 부분입니다.
 
-## 6) 특정 정책을 가진 토큰을 발급하기
+## 7) 특정 정책을 가진 토큰을 발급하기
 my_policy.hcl
 ```
 path "aws/insta" {
@@ -154,6 +154,8 @@ vault kv get aws/insta
 ![image](https://user-images.githubusercontent.com/36031420/124376713-477d1a00-dce3-11eb-90ad-89b13b5ecf03.png)
 
 네 잘되네요. 이 토큰을 부트앱에 쥐어줘서 쓰게 하도록 합시다.
+
+## 8) app에 token설정
 
 [이 파일에 쓰면 됨](https://github.com/INSPJT/instagram_clone_backend/blob/master/src/main/resources/application-real.yml)
 
