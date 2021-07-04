@@ -1,4 +1,4 @@
-# Backend CI/CD/Git Acions 정리
+# Backend CI/CD/Github Acions 정리
 
 ## Issues and Goals
 
