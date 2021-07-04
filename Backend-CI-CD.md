@@ -74,7 +74,7 @@ $ nohup run.sh &
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob1.PNG" width="100%"></img>
 </div>
 
-- CI/CD에 배포된걸 오른쪽 상단의 Re-run-jobs를 실행합니다.
+- CI/CD에 최근 배포된걸 오른쪽 상단의 Re-run-jobs를 실행합니다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob2.PNG" width="100%"></img>
 </div>
