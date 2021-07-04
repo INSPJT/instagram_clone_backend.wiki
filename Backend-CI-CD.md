@@ -39,6 +39,13 @@ $ nohup run.sh &
 ```
 
 2. 최근 Actions CI/CD Re-run-jobs 실행
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob1.PNG" width="70%"></img>
+</div>
+
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob2.PNG" width="70%"></img>
+</div>
 
 3. 만약 배포버전과 이미 돌고 있으면 Backend id 확인하고 stop 하고 삭제
 ```
