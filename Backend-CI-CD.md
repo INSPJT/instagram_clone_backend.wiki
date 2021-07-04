@@ -39,10 +39,13 @@ $ nohup run.sh &
 ```
 
 2. 최근 Actions CI/CD Re-run-jobs 실행
+
+- 그림과 같이 Actions의 CI/CD를 클릭하고 최근에 배포된 걸 클릭합니다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob1.PNG" width="100%"></img>
 </div>
 
+- CI/CD에 배포된걸 오른쪽 상단의 Re-run-jobs를 실행합니다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/rerunjob2.PNG" width="100%"></img>
 </div>
