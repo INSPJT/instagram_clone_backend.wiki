@@ -8,20 +8,24 @@
 
 ## CI/CD 설명, Git Actions 관련 설명
 
-- 작성 예정
+- 설명 작성 예정
 
 - Git Actions 만드는 방법
 
-new workflows를 누른다.
+1. new workflow를 누른다.
 
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes.PNG" width="40%"></img>
 </div>
 
-빨간색 박스의 글 부분을 누르면 actions의 xml를 작성하는 곳이 생성된다.
+2. 빨간색 박스의 글 부분을 누르면 actions의 xml를 작성하는 곳이 생성된다.
 <div>
 <img src="https://github.com/heonilp/study/blob/master/instagramside/pic/actionsmakes2.PNG" width="40%"></img>
 </div>
+
+3. Actions xml 작성을 한다.
+
+4. 아래 그림과 같이 경로에 저장이된다.
 
 ## Backend Project에 3가지 Github Actions 존재
 
