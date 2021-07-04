@@ -29,4 +29,7 @@
 
 3. [release-tag](https://github.com/INSPJT/instagram_clone_backend/actions/workflows/mastertag.yml)
 
-## Actions 재배포하는 법
+## Actions 재배포하는 법, EC2 재시작시
+
+
+## 참고
