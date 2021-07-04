@@ -34,6 +34,65 @@
 
 - [workflows xml파일](https://github.com/INSPJT/instagram_clone_backend/tree/master/.github/workflows)
 
+1. CI/CD
+``` xml
+name: CI/CD
+
+on:
+  push:
+    branches: [ master ]
+env:
+  DOCKER_IMAGE: ghcr.io/inspjt/instagram_clone_backend
+  VERSION: ${{ github.sha }}
+
+jobs:
+  build:
+    name: DockerBuild
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source code
+        uses: actions/checkout@v2
+      - name: Set up docker buildx
+        id: buildx
+        uses: docker/setup-buildx-action@v1
+      - name: Cache docker layers
+        uses: actions/cache@v2
+        with:
+          path: /tmp/.buildx-cache
+          key: ${{ runner.os }}-buildx-${{ env.VERSION }}
+          restore-keys: |
+            ${{ runner.os }}-buildx-
+      - name: Login to ghcr
+        uses: docker/login-action@v1
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.CR_PAT }}
+      - name: Build and push
+        id: docker_build
+        uses: docker/build-push-action@v2
+        with:
+          builder: ${{ steps.buildx.outputs.name }}
+          push: ${{ github.event_name != 'pull_request' }}
+          tags: ${{ env.DOCKER_IMAGE }}:${{ env.VERSION }}
+
+  deploy:
+    needs: build
+    name: Deploy
+    runs-on: [ self-hosted, label-development ]
+    steps:
+      - name: Login to ghcr
+        uses: docker/login-action@v1
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.CR_PAT }}
+      - name: Docker run
+        run: |
+          docker ps -q --filter "name=insta" | grep -q . && docker stop insta && docker rm -fv insta
+          docker run -itd -v /var/log:/var/log -p 8080:8080 --name insta -e profile=real --network host ${{ env.DOCKER_IMAGE }}:${{ env.VERSION }}
+```
+
 
 
 ## 참고
