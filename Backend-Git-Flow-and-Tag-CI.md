@@ -1,4 +1,4 @@
-# Backend Git Flow
+# Backend Git Flow and Tag CI
 
 ## Issues and Goal
 
