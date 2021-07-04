@@ -32,7 +32,12 @@
 
 ## Actions 재배포하는 법, EC2 재시작시 대응
 
-1. runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
+1. actions-runner 폴더 들어가서 run.sh 동작(백그라운드로 실행)
+
+<div>
+<img src="https://github.com/heonilp/study/blob/master/instagramside/pic/runner.png" width="100%"></img>
+</div>
+
 ```
 $ cd actions-runner
 $ nohup run.sh & 
